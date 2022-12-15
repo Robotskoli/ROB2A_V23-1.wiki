@@ -18,7 +18,7 @@ Setjið upp línu-sensora, þeir eru 3, notið sample program- Line followe Trip
 skoðið einnig þennan kóða í **File - Sensing - Line Tracking**.
 - Byrjið á því að gera flæðirit https://www.draw.io/. þegar búið farið í  File-export as - image .png
 - Gerið kóða í samræmi við flæðirit og vistið á github
-- Takið upp video og setjið tengil í það á github (t.d youtube) ath! þið megið einnig skila videoi á Innu
+- Takið upp video og setjið tengil í það á github (t.d youtube).
 - Skilið sló af github ykkar í Innu verkefni 4
 
 Hér eftir skulu öll verkefni vera þannig að hægt sé að stöðva vélmenni með því að þrýsta á einhvern takka á fjarstýringu og neyðarrofa á vélmenni.
