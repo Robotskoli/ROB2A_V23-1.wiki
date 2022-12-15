@@ -5,7 +5,7 @@
 
 Vægi þátta:
 1. Kóði 15 stig
-1. Flæðirit og sauðakóði 10 stig
+1. Flæðirit og eða sauðakóði 10 stig
 1. Virkni (myndband) 15 stig
 
 Við nýtum okkur **drivetrain** sem þið hafið kynnt ykkur, nýtið ykkur dæmin hér **File - Examples - Motion** til að koma ykkur af stað
@@ -20,7 +20,7 @@ ATH! vélmennið verður að vera innan við 20cm frá upphafsstað í loka stö
 
 Vægi þátta:
 1. Kóði 25 stig
-1. Flæðirit og sauðakóði 10 stig
+1. Flæðirit og eða sauðakóði 10 stig
 1. Virkni (myndband) 25 stig
 
 Forritið robot þannig að hann leysi þraut sem er á mynd fyrir neðan.
