@@ -1,4 +1,4 @@
-Fylgja línu,  vægi 15% af loka einkunn
+Fylgja línu,  vægi 10% af loka einkunn
 
 ***Linsensor linetracking***
 
