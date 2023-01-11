@@ -13,7 +13,7 @@ Vægi þátta:
 1. Virkni (myndband) 20 stig
 
 Sónar og lightsensor
-Forritið vélmennið þannig að hann geti keyrt  endalaust um svæði án þess að rekast á aðra hluti, notið sónar og light sensor.  Forritið einnig lightsensor þannig að vélmennið fari af stað þegar ljós í stofu eru kveikt og stoppi ef slökkt.
+Forritið vélmennið þannig að hann geti keyrt  endalaust um svæði án þess að rekast á aðra hluti, notið sónar og light sensor.  Forritið einnig lightsensor þannig að vélmennið fari af stað þegar ljós í stofu eru kveikt og stoppi ef slökkt. Buið til sér task sem sér um að birta heildarvegalengd (metrar) sem vélmennið hefur farið og meðalhraða(m/s) (nota timer og búa til föll sem reiknar þetta fyrir ykkur).
 Hér eftir skulu öll verkefni vera þannig að hægt sé að stöðva vélmenni með því að þrýsta á einhvern takka á fjarstýringu og á vélmenni.
 Gerið flæðiritið í http://draw.io þegar búið farið í  File-export as - image
 Skilið video af vélmenni leysa allar þrautinar setjið á YouTube og skilið slóð á videóið í Innu
