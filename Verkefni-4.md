@@ -16,6 +16,8 @@ Vægi þátta:
 Róbot á að fylgja línu sem er sett á golfið.
 Setjið upp línu-sensora, þeir eru 3, notið sample program- Line followe Triple Sensor line tracking til að koma ykkur af stað og UltraSonic  Range Modul. Lesið vel  og kynnið ykkur efni í V5 **File - Open Examples - en Turtorials - Device Setup Sensors**
 skoðið einnig þennan kóða í **File - Sensing - Line Tracking**.
+Gerið sér task sem birtir á skjá hvort vélmennið er hægrimegin, vinstrimegin eða á miðju línu og ef engin lína þá birtist
+**"Leita af línu"** Gerið ráðstafanir svo vélmennið finni línuna aftur má vera sér task :-)
 - Byrjið á því að gera flæðirit https://www.draw.io/. þegar búið farið í  File-export as - image .png
 - Gerið kóða í samræmi við flæðirit og vistið á github
 - Takið upp video og setjið tengil í það á github (t.d youtube).
