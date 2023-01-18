@@ -38,12 +38,13 @@ Vision sensor er málið hér kynnið ykkur þetta **File - Open Turtorials - Co
 og þetta **File - Open Turtorials - Tuning A Vision Sensor** . Nýtið ykkur svo þennan kóða **File - Open Examples - Sensing - Detecting Objects(Vision)**
 Skilið video af vélmenni leysa allar þrautinar setjið á YouTube og skilið slóð á videóið í repo
 Hér er kóðin gefin en þið breytið þannig að öll skilaboð eru á íslensku.
-
+--
 ## Vélmenni eltir hlut með ákveðin lit 30 stig
 Vægi þátta:
 1. Kóði 10stig
 1. Flæðirit og eða sauðakóði 10 stig
 1. Virkni (myndband) 10 stig
+
 Notið vision sensor í kóðanum ykkar til að láta vélmenni elta hlut með ákveðin lit og stoppar ef hlutur er innan við 40 cm frá
 og heldur áfram að elta ef meira en 40 cm. Vélmennið á að stoppa og bíða ef engin hlutur er í sjónmáli.
 Búið til sér task (thread) sem sér um að birta upplýsingar á skjá það sem vélmennið er að gera t.d beygi til hægri , fer áfram o.s.frv
