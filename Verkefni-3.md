@@ -38,7 +38,7 @@ Vision sensor er málið hér kynnið ykkur þetta **File - Open Turtorials - Co
 og þetta **File - Open Turtorials - Tuning A Vision Sensor** . Nýtið ykkur svo þennan kóða **File - Open Examples - Sensing - Detecting Objects(Vision)**
 Skilið video af vélmenni leysa allar þrautinar setjið á YouTube og skilið slóð á videóið í repo
 Hér er kóðin gefin en þið breytið þannig að öll skilaboð eru á íslensku.
---
+
 ## Vélmenni eltir hlut með ákveðin lit 30 stig
 Vægi þátta:
 1. Kóði 10stig
