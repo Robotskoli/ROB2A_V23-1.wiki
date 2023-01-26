@@ -14,3 +14,4 @@ Vægi þátta:
 
 Verkefnið er að klára LAB 10 , munið að lesa allt efni í þeirri röð sem það kemur fyrir
 verkefnið er <a href="https://education.vex.com/stemlabs/workcell/stemlab/conveyor-systems-and-sensors/introduction-video" target="_blank">hér</a>
+[hér](https://education.vex.com/stemlabs/workcell/stemlab/conveyor-systems-and-sensors/introduction-video){:target="_blank"}
