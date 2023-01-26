@@ -1,6 +1,6 @@
-Fylgja línu,  vægi 15% af loka einkunn
+Armur og færiband,  vægi 15% af loka einkunn
 
-***Vélarmur***
+***Vélarmur og færiband***
 
 Lesið allt í lesefni áður en þið byrjið verkefnið það er nauðsynlegt að þið skiljið efnið og tækin sem þið eruð að vinna með.
 
@@ -9,5 +9,8 @@ Lesefni:
 
 Vægi þátta:
 1. Kóði 40 stig
-1. Flæðirit og sauðakóði 20 stig
+1. Flæðirit og eða sauðakóði 20 stig
 1. Virkni (myndband) 40 stig
+
+Verkefnið er að klára LAB 10 , munið að lesa allt efni í þeirri röð sem það kemur fyrir
+verkefniðer [hér](https://education.vex.com/stemlabs/workcell/stemlab/conveyor-systems-and-sensors/introduction-video)
