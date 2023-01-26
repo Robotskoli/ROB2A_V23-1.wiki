@@ -8,9 +8,8 @@ Lesefni:
 - [Workcell](https://education.vex.com/stemlabs/workcell)
 
 Vægi þátta:
-1. Kóði 40 stig
-1. Flæðirit og eða sauðakóði 20 stig
-1. Virkni (myndband) 40 stig
+1. Kóði 50 stig
+1. Virkni (myndband) 50 stig
 
 Verkefnið er að klára LAB 10 , munið að lesa allt efni í þeirri röð sem það kemur fyrir
 verkefnið er [hér](https://education.vex.com/stemlabs/workcell/stemlab/conveyor-systems-and-sensors/introduction-video)
