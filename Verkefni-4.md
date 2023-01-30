@@ -6,7 +6,7 @@ Lesið allt í lesefni áður en þið byrjið verkefnið það er nauðsynlegt 
 
 Lesefni:
 - [Linesensor](https://kb.vex.com/hc/en-us/articles/360039287611-Using-the-V5-3-Wire-Line-Tracker)
-- [Ultrasonic-rangefinder](https://kb.vex.com/hc/en-us/articles/360038608771-Using-the-V5-3-Wire-UltraSonic-Range-Finder)
+
 
 Vægi þátta:
 1. Kóði 40 stig
